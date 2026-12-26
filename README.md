@@ -3,7 +3,15 @@
 A chief of staff, a growth agent and a finance agent that help run Marjoz Farm, a fresh produce supplier in Kampala. Each has its own job, and each is told to disagree when the evidence says so.
 
 **Status:** in use since November 2026
-**My role:** co-founder. I designed the roles, wrote the rules with Claude, and approve anything that leaves the business.
+**My role:** founder. I designed the roles, wrote the rules with Claude, and approve anything that leaves the business.
+
+## The idea
+
+The agents are there to make the team's work easier. They take on the time-consuming parts, so people can focus on customers, suppliers and decisions. For example:
+
+- **Social media:** creating posts for Instagram
+- **Sales:** drafting cold emails, then sending them once a person approves
+- **Orders:** turning clients' order forms into packing lists for the different restaurants, before the team packs and delivers
 
 ## The team
 
@@ -11,7 +19,7 @@ A chief of staff, a growth agent and a finance agent that help run Marjoz Farm, 
 |---|---|
 | **Chief of staff** | Gives out tasks, checks one agent's work against another's, and writes the weekly management report |
 | **Growth and product** | Searches public listings for leads, researches them, drafts emails and proposals, and looks after content and the website |
-| **Procurement and finance** | Combines customer orders into one buying list, checks prices, records tax (EFRIS) invoices in Zoho Books, tracks what customers owe and what we owe, and prepares profit reports |
+| **Procurement and finance** | Turns customer orders into packing lists for each restaurant, checks prices, records tax (EFRIS) invoices in Zoho Books, tracks what customers owe and what we owe, and prepares profit reports |
 
 ```mermaid
 flowchart TD
