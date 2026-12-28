@@ -1,79 +1,89 @@
-# Three AI agents that help run a small business, and argue about it
+# Three AI agents that help run a small business, and check each other's work
 
-A chief of staff, a growth agent and a finance agent that help run Marjoz Farm, a fresh produce supplier in Kampala. Each has its own job, and each is told to disagree when the evidence says so.
+Most small businesses have the same four problems: finding customers, getting orders right, keeping the money straight, and knowing what to do next. I gave those jobs to three AI agents and made it a rule that they must question each other.
 
-**Status:** in use since November 2026
-**My role:** founder. I designed the roles, wrote the rules with Claude, and approve anything that leaves the business.
+**The agents support the team. They don't replace it.** They prepare the work, and people check it, change it and make the final decisions.
 
-## The idea
+**In use since:** November 2026, on one of the personal projects I work on, a fresh produce business in Kampala  
+**My part:** I designed the roles and wrote the rules with Claude.
 
-The agents are there to make the team's work easier. They take on the time-consuming parts, so people can focus on customers, suppliers and decisions. For example:
+## What they take off our hands
 
-- **Social media:** creating posts for Instagram
-- **Sales:** drafting cold emails, then sending them once a person approves
-- **Orders:** turning clients' order forms into packing lists for the different restaurants, before the team packs and delivers
+| The problem | Before | What the agents prepare | What the team decides |
+|---|---|---|---|
+| **Finding customers** | Searching and writing each email by hand | Find businesses in public listings, research them and draft the email | Who to contact, and what gets sent |
+| **Getting orders right** | Retyping each client's order form | Turn the forms into one packing list per client | Whether the list is right, then packs and delivers |
+| **Keeping money straight** | Comparing prices and invoices line by line | Check prices, record tax invoices, track who owes what | Prices, credit and payments |
+| **Knowing what's next** | Work scattered across chats and files | One task list and one weekly report | What matters this week |
+| **Being seen** | Starting every post from a blank page | Draft posts and look after website content | What gets posted |
 
-## The team
+## Who does what
 
-| Agent | What it does |
-|---|---|
-| **Chief of staff** | Gives out tasks, checks one agent's work against another's, and writes the weekly management report |
-| **Growth and product** | Searches public listings for leads, researches them, drafts emails and proposals, and looks after content and the website |
-| **Procurement and finance** | Turns customer orders into packing lists for each restaurant, checks prices, records tax (EFRIS) invoices in Zoho Books, tracks what customers owe and what we owe, and prepares profit reports |
+- **Chief of staff:** gives out tasks, compares one agent's work with another's and writes the weekly report
+- **Growth:** leads, emails, content and the website
+- **Finance & procurement:** orders, prices, supplier costs, invoices and draft profit reports
+- **The team:** makes the final decision on all of it
 
 ```mermaid
 flowchart TD
-  F[Founder: approves and decides] --> C[Chief of staff]
-  C --> G[Growth and product]
-  C --> P[Procurement and finance]
-  G <-->|challenge each other| P
+  F[The team: makes the final decisions] --> C[Chief of staff]
+  C --> G[Growth]
+  C --> P["Finance & procurement"]
+  G <-->|question each other| P
   G --> C
   P --> C
 ```
 
-## How they argue
+## Why I made them argue
 
-1. Each agent forms its own view before reading anyone else's.
-2. They question each other's numbers and assumptions.
-3. The chief of staff records the decision and the reason.
-4. If they still disagree, it comes to me with both sides written out.
+One AI agent can be wrong and sound sure. So:
 
-**Rank doesn't win, evidence does.** They may disagree with the chief of staff, and with me.
+1. Each agent forms its own view before it reads the others'.
+2. They question each other's numbers.
+3. The chief of staff writes down the decision and the reason.
+4. If they still disagree, the team hears both sides and decides.
 
-Real examples:
-- The chief of staff caught two arithmetic errors in one sales report.
-- The sales agent showed that my target for new customers was wrong for that month, using our own order data.
-- The marketing agent found that our Instagram link pointed to a web address that didn't exist.
+**Evidence wins, not rank.** They can disagree with people too, but people have the last word. It has already helped:
 
-## What they've done so far
+- The chief of staff caught two arithmetic errors in a sales report.
+- The growth side used our own order data to show that our target for new customers was wrong that month.
 
-| Work | Result by 25 December 2026 |
+## Results so far
+
+| | By 25 December 2026 |
 |---|---|
-| Potential customers found and recorded | 896 |
-| Prospects marked as contacted | 65 |
-| Tasks tracked across the business | 56, with 14 finished |
-| Customer reporting | A weekly customer report since mid-November |
+| Possible customers found and recorded | 896 |
+| Contacted | 65 |
+| Cold emails | We sent a number of them, and 2% got a positive reply on day one |
+| Tasks tracked | 56, with 14 finished |
 
-**What hasn't worked yet:** the first round of ten Instagram messages got no replies. Every new message now includes a price list.
+## What I'm learning now: who to call first
+
+With 896 names and a 2% reply rate, the question is which ones are worth contacting first. I'm learning to rank leads by how likely they are to convert, using what happened with earlier leads. It's the same idea as expected goals in football: every shot has a chance of going in, and every lead has a chance of becoming a customer.
 
 ## What the agents can't do alone
 
-- Send a message to a new customer
+- Message a new customer
 - Change a price or approve credit
 - Move money
 - Invent a number. "I don't know" is an accepted answer
 
-## What I learned
+## Try it in your own business
 
-- **Fewer agents worked better.** I started with five. They spent more effort debating one pricing question than it was worth, so I merged them into three, with one owner for each question.
-- **Agree where the true number lives.** Careful checking against the wrong file still gives a wrong answer. Each type of data now has one official source.
-- **Let code do the arithmetic.** AI reads the orders. Scripts compare the prices and add the totals.
+You don't need three agents. Start with one job.
+
+1. Pick a task you repeat every week and write down each step.
+2. Ask AI to do one step. Check it against your own answer.
+3. Write a short "never do this alone" list.
+4. Add a second agent only when you need someone to check the first.
+
+**What I'd do differently:** I started with five agents. They spent more effort debating one pricing question than it was worth, so I merged them into three. I'd also decide earlier which file holds the true number, and let simple code do the arithmetic.
+
+My [free AI learning plan](https://shafiqm91.github.io/ai-learning-plan/) helps you choose that first job.
 
 ## Built with
 
-Claude Code, Claude skills, small scripts, Zoho Books and Google Drive. The weekly cycle is started by hand, not on a schedule.
-
-## Note
+Claude Code, Claude skills, small scripts, accounting software and Google Drive. A person starts the weekly cycle.
 
 This is a case study. Customer names, prices and accounts are private.
 
